@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magonotecrators-max.github.io/kurashi-hikaku/sitemap.xml
